@@ -1,1 +1,1 @@
-Ncvk
+![Stamping Machine](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFwiGPVqmz78%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DFwiGPVqmz78&tbnid=_0NG5Lp6QP9CIM&vet=12ahUKEwi5urDYnOb3AhXZhNgFHcZOCm8QMygDegUIARDpAg..i&docid=awOV-8H6esZExM&w=1280&h=720&q=automated%20stamping%20machine&ved=2ahUKEwi5urDYnOb3AhXZhNgFHcZOCm8QMygDegUIARDpAg)
