@@ -1,6 +1,8 @@
 The stamping is a process for reproducing text and images using a templates. The printing include the movable type. y. The paper is the most common material, it is also done on metals, plastics, cloth and composite material. The movable type printing have been called the most important invention of the second millennium. This is cost effective, less maintenance and gives considerable output.We visited few websites given by the faculty and youtube videos.
 
-youtube link:-  https://youtu.be/ZdLs4QHct60
+Here are some of youtube videos we reffered:-
+ 1)  https://youtu.be/ZdLs4QHct60
+ 2)  https://youtu.be/FwiGPVqmz78
    
    
 
