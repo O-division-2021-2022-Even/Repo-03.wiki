@@ -10,5 +10,5 @@ Here are some of youtube videos we reffered:-
     
      
 
-In this paper we conclude that “Automatic stamping machine” It is the reliable printing mechanism this replaces traditional hand stamping on any object. The general purpose of the present invention, which will be described subsequently in greater details, is to provide a portable automatic 
+In this paper we conclude that “Automatic stamping machine”, it is the reliable printing mechanism this replaces traditional hand stamping on any object. The general purpose of the present invention, which will be described subsequently in greater details, is to provide a portable automatic 
 pneumatic stamping machine which has many advantages of the low power consumption effective performance and many specified features of the system.
